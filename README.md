@@ -5,7 +5,7 @@ iOS + Android.
 
 - `stations.json` — every stream verified live with ffprobe + strict
   TLS from the fleet QA box on 2026-12-07; per-URL bitrates are
-  measured, never estimated. 107 stations in Haitian Creole, French,
+  measured, never estimated. 158 stations in Haitian Creole, French,
   English and Spanish, grouped by department.
 - Schema mirrors the fleet's other `<country>-radio-stations` repos.
 - The app refreshes from this file at runtime (bundled snapshot →
